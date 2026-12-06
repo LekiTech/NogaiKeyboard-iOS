@@ -91,17 +91,18 @@ credits; attribution of third-party material is in the repository
 
 ## Icon and colours
 
-The app icon is the owner's artwork (a green winged wolf outlined in gold
-on a cyan field, above a white keyboard), delivered as a 1254 × 1254 WebP
-and kept as delivered in `docs/branding/NogaiKeyboard_AppIcon_1254.webp`.
-`scripts/make_icon.py` scales it to the 1024 × 1024 opaque RGB PNG iOS
-takes (`AppIcon.appiconset/AppIcon-1024.png`) and to the 512 px logo of the
-app's screen (`AppLogo.imageset/AppLogo.png`), and checks that it is a
-full-bleed square without transparency or pre-rounded corners. Nothing is
-redrawn. If a 1024 px original is added as
-`docs/branding/NogaiKeyboard_AppIcon_1024.png`, the script uses it without
-scaling.
+The app icon is the owner's artwork: the Nogai tamga in a white roundel
+above a white keyboard, on a red field. It was delivered as a 1024 × 1024
+opaque RGB PNG and is kept as delivered in
+`docs/branding/NogaiKeyboard_AppIcon_1024.png`, the one branding source.
+`scripts/make_icon.py` installs that file byte for byte as the app icon
+(`AppIcon.appiconset/AppIcon-1024.png`) and scales it to the 512 px logo of
+the app's screen (`AppLogo.imageset/AppLogo.png`); it checks that the
+artwork is a full-bleed square without transparency or pre-rounded corners.
+Nothing is redrawn. The script pins the artwork by its SHA-256 and stops on
+any other file, so new artwork is installed by replacing the file and the
+hash together.
 
-`AccentColor` is the emblem's green deepened for white text on it
-(#007D00, dark mode #32C850); `BrandTint` is the field's cyan deepened to
-be readable as text (#0085B5, dark mode #33C9FF).
+The interface colours are separate from the icon: `AccentColor` is a green
+dark enough for white text on it (#007D00, dark mode #32C850), and
+`BrandTint` is a blue readable as text (#0085B5, dark mode #33C9FF).
