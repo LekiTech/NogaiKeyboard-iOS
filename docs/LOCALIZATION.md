@@ -103,6 +103,7 @@ Nothing is redrawn. The script pins the artwork by its SHA-256 and stops on
 any other file, so new artwork is installed by replacing the file and the
 hash together.
 
-The interface colours are separate from the icon: `AccentColor` is a green
-dark enough for white text on it (#007D00, dark mode #32C850), and
-`BrandTint` is a blue readable as text (#0085B5, dark mode #33C9FF).
+The app's colours come from the icon: `AccentColor` and `BrandTint` are
+both its red (#C00204, the colour of the field; white text on it has a
+contrast of 6.5 : 1). In dark mode both are #FF6259, the lighter red the
+sibling apps use there, readable on a dark background.
